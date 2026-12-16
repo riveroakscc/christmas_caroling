@@ -194,7 +194,7 @@ html[data-theme="light"]{color-scheme:light}html[data-theme="light"] body{backgr
 #back-to-top {
   position: fixed;
   right: max(12px, env(safe-area-inset-right));
-  bottom: calc(max(12px, env(safe-area-inset-bottom)) + var(--footer-clearance, 0px));
+  top: max(12px, env(safe-area-inset-top));
   z-index: 1000;
   width: 48px;
   height: 48px;
@@ -223,23 +223,11 @@ html[data-theme="light"] #back-to-top:focus-visible { outline-color: #203b29; }
 <script id="back-to-top-script">
 (() => {
   const button = document.getElementById('back-to-top');
-  const footers = Array.from(document.querySelectorAll('.foot'));
   let scheduled = false;
   function refresh() {
     scheduled = false;
     button.hidden = window.scrollY < 180;
-    if (button.hidden) return;
-    const viewportHeight = document.documentElement.clientHeight;
-    const viewportWidth = document.documentElement.clientWidth;
-    let clearance = 0;
-    for (const footer of footers) {
-      const rect = footer.getBoundingClientRect();
-      if (rect.top < viewportHeight - 12 && rect.bottom > viewportHeight - 76 &&
-          rect.right > viewportWidth - 74 && rect.left < viewportWidth - 12) {
-        clearance = Math.max(clearance, viewportHeight - rect.top + 4);
-      }
-    }
-    button.style.setProperty('--footer-clearance', Math.min(clearance, Math.max(0,viewportHeight-100)) + 'px');
+
   }
   function schedule() {
     if (!scheduled) {
