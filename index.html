@@ -74,9 +74,161 @@ html[data-theme="light"]{color-scheme:light}html[data-theme="light"] body{backgr
 <section aria-labelledby="song-we-three-kings-p4-heading" class="page song" id="song-we-three-kings-p4"><header><p class="count">Page 4 of 5</p><h2 id="song-we-three-kings-p4-heading">We Three Kings</h2><div aria-label="Text size" class="controls"><button aria-label="Smaller text" data-change="-1">A−</button><button class="fit" data-change="0">Fit to screen</button><button aria-label="Larger text" data-change="1">A+</button></div></header><div class="lyrics"><div class="line">Myrrh is mine, its bitter perfume</div><div class="line">Breathes a life of gathering gloom;</div><div class="line">Sorrowing, sighing, bleeding, dying,</div><div class="line">Sealed in the stone-cold tomb.</div><div class="line verse">O star of wonder, star of night,</div><div class="line">Star with royal beauty bright,</div><div class="line">Westward leading, still proceeding,</div><div class="line">Guide us to thy perfect light.</div></div><footer class="foot"><a class="back previous" href="#song-we-three-kings-p3">← Previous Page</a><a class="back index-link" href="#index">↑ Index</a><a class="back next" href="#song-we-three-kings-p5">Next Page →</a></footer></section>
 <section aria-labelledby="song-we-three-kings-p5-heading" class="page song" id="song-we-three-kings-p5"><header><p class="count">Page 5 of 5</p><h2 id="song-we-three-kings-p5-heading">We Three Kings</h2><div aria-label="Text size" class="controls"><button aria-label="Smaller text" data-change="-1">A−</button><button class="fit" data-change="0">Fit to screen</button><button aria-label="Larger text" data-change="1">A+</button></div></header><div class="lyrics"><div class="line">Glorious now behold Him arise,</div><div class="line">King and God and Sacrifice;</div><div class="line">Alleluia, Alleluia,</div><div class="line">Sounds through the earth and skies.</div><div class="line verse">O star of wonder, star of night,</div><div class="line">Star with royal beauty bright,</div><div class="line">Westward leading, still proceeding,</div><div class="line">Guide us to thy perfect light.</div></div><footer class="foot"><a class="back previous" href="#song-we-three-kings-p4">← Previous Page</a><a class="back index-link" href="#index">↑ Index</a></footer></section>
 <section aria-labelledby="song-8-heading" class="page song" id="song-8"><header><p class="count">Page 1 of 2</p><h2 id="song-8-heading">We Wish You a Merry Christmas</h2><div aria-label="Text size" class="controls"><button aria-label="Smaller text" data-change="-1">A−</button><button class="fit" data-change="0">Fit to screen</button><button aria-label="Larger text" data-change="1">A+</button></div></header><div class="lyrics"><div class="line">We wish you a Merry Christmas,</div><div class="line">We wish you a Merry Christmas,</div><div class="line">We wish you a Merry Christmas,</div><div class="line">And a Happy New Year!</div><div class="line">Good tidings we bring to you and your kin;</div><div class="line">Good tidings for Christmas and a Happy New Year!</div></div><footer class="foot"><a class="back index-link" href="#index">↑ Index</a><a class="back next" href="#song-8-p2">Next Page →</a></footer></section>
-<section aria-labelledby="song-8-p2-heading" class="page song" id="song-8-p2"><header><p class="count">Page 2 of 2</p><h2 id="song-8-p2-heading">We Wish You a Merry Christmas</h2><div aria-label="Text size" class="controls"><button aria-label="Smaller text" data-change="-1">A−</button><button class="fit" data-change="0">Fit to screen</button><button aria-label="Larger text" data-change="1">A+</button></div></header><div class="lyrics"><div class="line">Oh, bring us some figgy pudding,</div><div class="line">Oh, bring us some figgy pudding,</div><div class="line">Oh, bring us some figgy pudding,</div><div class="line">And bring it right here!</div><div class="line verse">We wish you a Merry Christmas,</div><div class="line">We wish you a Merry Christmas,</div><div class="line">We wish you a Merry Christmas,</div><div class="line">And a Happy New Year!</div></div><footer class="foot"><a class="back previous" href="#song-8">← Previous Page</a><a class="back index-link" href="#index">↑ Index</a></footer></section><script>
-(()=>{const songs=[...document.querySelectorAll('.song')];let offset=0;try{offset=Math.max(-4,Math.min(12,Number(localStorage.getItem('rocc-text-offset'))||0))}catch(e){} function fit(s){const l=s.querySelector('.lyrics'),h=s.querySelector('header'),f=s.querySelector('.foot'),css=getComputedStyle(s);const height=(window.visualViewport?.height||window.innerHeight)-parseFloat(css.paddingTop)-parseFloat(css.paddingBottom)-h.offsetHeight-f.offsetHeight-4;let low=16,high=64;while(low<high){const mid=Math.ceil((low+high)/2);l.style.fontSize=mid+'px';if(l.scrollHeight<=height)low=mid;else high=mid-1}l.style.fontSize=Math.max(14,low+offset*3)+'px'}function resize(){songs.forEach(fit)}function current(){return document.getElementById(location.hash.slice(1))}document.addEventListener('click',e=>{const b=e.target.closest('button[data-change]');if(!b)return;const s=b.closest('.song'),n=Number(b.dataset.change);offset=n===0?0:Math.max(-4,Math.min(12,offset+n));try{localStorage.setItem('rocc-text-offset',offset)}catch(e){}resize();s.scrollIntoView({block:'start'})});let timer;window.addEventListener('resize',()=>{clearTimeout(timer);timer=setTimeout(resize,100)});resize();window.visualViewport?.addEventListener('resize',()=>{clearTimeout(timer);timer=setTimeout(resize,100)});window.addEventListener('load',()=>{resize();current()?.scrollIntoView({block:'start'})});})();
+<section aria-labelledby="song-8-p2-heading" class="page song" id="song-8-p2"><header><p class="count">Page 2 of 2</p><h2 id="song-8-p2-heading">We Wish You a Merry Christmas</h2><div aria-label="Text size" class="controls"><button aria-label="Smaller text" data-change="-1">A−</button><button class="fit" data-change="0">Fit to screen</button><button aria-label="Larger text" data-change="1">A+</button></div></header><div class="lyrics"><div class="line">Oh, bring us some figgy pudding,</div><div class="line">Oh, bring us some figgy pudding,</div><div class="line">Oh, bring us some figgy pudding,</div><div class="line">And bring it right here!</div><div class="line verse">We wish you a Merry Christmas,</div><div class="line">We wish you a Merry Christmas,</div><div class="line">We wish you a Merry Christmas,</div><div class="line">And a Happy New Year!</div></div><footer class="foot"><a class="back previous" href="#song-8">← Previous Page</a><a class="back index-link" href="#index">↑ Index</a></footer></section>
+
+
+<style>
+.page, .page.song {
+  min-height: var(--rocc-page-height, 100svh);
+}
+</style>
+<script>
+(() => {
+  const songs = Array.from(document.querySelectorAll('.song'));
+  const root = document.documentElement;
+  const touchScreen = window.matchMedia('(pointer: coarse)').matches;
+
+  let offset = 0;
+
+  try {
+    offset = Math.max(-4, Math.min(12,
+      Number(localStorage.getItem('rocc-text-offset')) || 0
+    ));
+  } catch (e) {}
+
+  const probe = document.createElement('div');
+
+  Object.assign(probe.style, {
+    position: 'fixed',
+    visibility: 'hidden',
+    pointerEvents: 'none',
+    width: '0',
+    height: '100vh',
+    inset: '0 auto auto 0'
+  });
+
+  if (window.CSS && CSS.supports('height', '100svh')) {
+    probe.style.height = '100svh';
+  }
+
+  document.body.appendChild(probe);
+
+  let pageHeight = 0;
+  let layoutWidth = 0;
+
+  function measureHeight() {
+    return Math.round(probe.getBoundingClientRect().height)
+      || window.innerHeight;
+  }
+
+  function fit(section) {
+    const lyrics = section.querySelector('.lyrics');
+    const header = section.querySelector('header');
+    const footer = section.querySelector('.foot');
+    const css = getComputedStyle(section);
+
+    const height = pageHeight
+      - parseFloat(css.paddingTop)
+      - parseFloat(css.paddingBottom)
+      - header.offsetHeight
+      - footer.offsetHeight
+      - 4;
+
+    let low = 16;
+    let high = 64;
+
+    while (low < high) {
+      const mid = Math.ceil((low + high) / 2);
+      lyrics.style.fontSize = mid + 'px';
+
+      if (lyrics.scrollHeight <= height) {
+        low = mid;
+      } else {
+        high = mid - 1;
+      }
+    }
+
+    lyrics.style.fontSize = Math.max(14, low + offset * 3) + 'px';
+  }
+
+  function fitAll() {
+    songs.forEach(fit);
+  }
+
+  function updateLayout(force = false) {
+    const width = root.clientWidth;
+
+    if (!force && touchScreen && width === layoutWidth) {
+      return false;
+    }
+
+    const height = measureHeight();
+
+    if (!force && width === layoutWidth && height === pageHeight) {
+      return false;
+    }
+
+    layoutWidth = width;
+    pageHeight = height;
+
+    root.style.setProperty('--rocc-page-height', pageHeight + 'px');
+
+    fitAll();
+    return true;
+  }
+
+  document.addEventListener('click', e => {
+    const button = e.target.closest('button[data-change]');
+
+    if (!button) return;
+
+    const section = button.closest('.song');
+
+    if (!section) return;
+
+    const change = Number(button.dataset.change);
+
+    offset = change === 0
+      ? 0
+      : Math.max(-4, Math.min(12, offset + change));
+
+    try {
+      localStorage.setItem('rocc-text-offset', offset);
+    } catch (e) {}
+
+    fitAll();
+
+    section.scrollIntoView({
+      block: 'start',
+      behavior: 'instant'
+    });
+  });
+
+  let timer;
+
+  window.addEventListener('resize', () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => updateLayout(), 150);
+  });
+
+  updateLayout(true);
+
+  window.addEventListener('load', () => {
+    updateLayout();
+
+    const section = document.getElementById(location.hash.slice(1));
+
+    if (section) {
+      section.scrollIntoView({
+        block: 'start',
+        behavior: 'instant'
+      });
+    }
+  }, {once: true});
+})();
 </script>
+
+  
 <!-- Paste this entire section immediately before the closing body tag of your existing songbook. -->
 <section class="page" id="credits" aria-labelledby="credits-heading">
   <header>
